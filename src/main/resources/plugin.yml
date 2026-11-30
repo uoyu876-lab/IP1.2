@@ -1,0 +1,12 @@
+name: CityID
+version: 1.0.0
+main: th.cityid.CityID
+api-version: '1.20'
+description: In-game ID card registered from the web page
+commands:
+  register:
+    description: ลงทะเบียนและรับบัตรประชาชนในเกม
+    usage: /register <รหัสยืนยัน>
+  mycard:
+    description: รับบัตรประชาชนใหม่ (กรณีทำหาย)
+    usage: /mycard
